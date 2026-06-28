@@ -26,4 +26,4 @@ python -m pytest
 
 ## Goal
 
-This is a practice repostiory created to learn the GitHub pull request workflow.
+This is a practice repository created to learn the GitHub pull request workflow.
